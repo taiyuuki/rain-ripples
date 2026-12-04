@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>雨滴涟漪 · vgpu</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="water" aria-label="雨滴落在水面上的涟漪模拟"></canvas>
+
+    <aside class="hud" aria-label="控制面板">
+      <h1>雨滴涟漪 <small>vgpu · ping-pong 波动方程</small></h1>
+
+      <label>
+        <span class="row">雨量 <output id="rain-out">6 滴 / 秒</output></span>
+        <input id="rain" type="range" min="0" max="30" step="1" value="6" />
+      </label>
+
+      <label>
+        <span class="row">涟漪寿命 <output id="life-out">中</output></span>
+        <input id="life" type="range" min="0" max="1" step="0.01" value="0.78" />
+      </label>
+
+      <p class="hint">点击或拖动水面，手动落一滴雨</p>
+      <p class="status" id="status">正在初始化 WebGPU…</p>
+    </aside>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

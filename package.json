@@ -1,0 +1,25 @@
+{
+  "name": "rain-ripples",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Raindrops on water: a ping-pong wave simulation plus a water shading pass, built with vgpu.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "verify": "node scripts/verify-headless.ts"
+  },
+  "dependencies": {
+    "pngjs": "7.0.0",
+    "vgpu": "0.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "@types/pngjs": "6.0.5",
+    "@vgpu/wgsl": "0.6.0",
+    "typescript": "7.0.2",
+    "vite": "8.4.1"
+  }
+}
